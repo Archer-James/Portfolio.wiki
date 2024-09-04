@@ -1,0 +1,1 @@
+Welcome to my portfolio! My name is Archer James and I am a Computer Science major with a concentration in Digital Art and a minor in Data Science. My portfolio showcases my coding projects as well as links to my HTML pages to view them in action. 
